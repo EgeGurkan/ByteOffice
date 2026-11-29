@@ -4,7 +4,7 @@
 
 This repository contains **no app code, binaries or web builds**. It is only a launcher page with links. It is **unofficial** and **not affiliated with, sponsored or endorsed by the ArtCraft Team** (see [Trademarks](#trademarks)). The page itself says so in its header ("Unofficial Craft App Suite") and footer.
 
-[https://egegurkan.github.io/ByteOffice/](https://egegurkan.github.io/ByteOffice/)
+**Live:** [https://egegurkan.github.io/ByteOffice/](https://egegurkan.github.io/ByteOffice/)
 
 ## How it works
 
@@ -130,7 +130,7 @@ The LinkedIn icon is licensed under CC BY 4.0 (attribution above); the other emb
 
 ## Disclaimer
 
-- This page is provided "as is", without warranty of any kind. It is not legal advice.
+- This page is provided "as is", without warranty of any kind. To the maximum extent permitted by law, the author is not liable for any damages or data loss arising from its use or from the apps it opens. This README is not legal advice.
 - It does not host, modify or distribute the apps. Whoever runs the server is responsible for obtaining the apps from their official sources and for complying with their licenses.
 - Several apps are labeled by their publishers as early alpha or in development. Keep your own backups; use the apps' Save/Export functions to keep copies of your work on your device.
 - If you are a rights holder and want something changed or removed, please open an issue.
