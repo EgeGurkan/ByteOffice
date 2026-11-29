@@ -9,14 +9,14 @@ This repository contains **no app code, binaries or web builds**. It is only a l
 ## How it works
 
 - `index.html` is a static file (no server-side code), so it can be hosted on GitHub Pages; the app list is not in the file but is loaded when the page opens (see below).
-- Until your server has been reached, every app card shows an **Install** button. Pressing it asks for the server address and tries it right away: if the address is right, the list is replaced by your server's list and the apps installed there show **Open**, which opens `<server>/<app-id>/` — the web build of that app served by **your own server**. If the server cannot be reached, the page says so and the buttons stay **Install**.
-- **The server address is not stored in this repository.** It is typed once after pressing **Install**, or given in the link you share privately; the page then remembers it in that browser (`localStorage`) and removes it from the address bar:\
+- Until your server has been reached, every app card shows a **Download** button. Pressing it asks for the server address and tries it right away: if the address is right, the list is replaced by your server's list and the apps installed there show **Open**, which opens `<server>/<app-id>/` — the web build of that app served by **your own server**. If the server cannot be reached, the page says so and the buttons stay **Download**.
+- **The server address is not stored in this repository.** It is typed once after pressing **Download**, or given in the link you share privately; the page then remembers it in that browser (`localStorage`) and removes it from the address bar:\
   https://\<user\>.github.io/\<repository\>/?server=https://\<machine\>.\<tailnet\>.ts.net/\<path\>/\
   On later visits the apps show **Open** straight away whenever the server can be reached.
 - Only people who can reach your server (for example members of your tailnet, or people you shared the machine with) can open the apps. Everyone else can see the page, but the apps will not load.
 - **`index.html`** **contains no app list.** The list is loaded live every time the page opens, so this page always matches the launcher page on your server:
     1. From your server: `<server>/data.json`, the same data your server's own launcher page uses (installed apps, versions, update dates). New apps and new versions installed on the server appear here automatically.
-    2. If the server cannot be reached: the official, signed catalog from `getartcraft.com` (`launcher-catalog.toml`, verified in the browser with the ArtCraft Launcher's pinned Ed25519 key). Every app in it is shown with an **Install** button (see above); versions are not shown, because the catalog has none.
+    2. If the server cannot be reached: the official, signed catalog from `getartcraft.com` (`launcher-catalog.toml`, verified in the browser with the ArtCraft Launcher's Ed25519 key; if the publisher has changed the key, the page fetches the current public key from the ArtCraft Launcher repository on GitHub and verifies with that). Every app in it is shown with an **Download** button (see above); versions are not shown, because the catalog has none.
     3. If neither can be reached: the page stays empty. The list is never stored in the repository or in the browser.
 - **Refresh button:** it appears only after the server could be reached (step 1). Pressing it asks your server to check for app updates (`POST <server>/api/update`, progress from `<server>/api/status`); if a new version was installed, the page reloads with the new list.
 - Everything loaded is validated (ids, repositories, `https://` links, icon and screenshot addresses) before it is shown. Descriptions are in English as published; the interface can be switched between English and Turkish.
@@ -41,7 +41,7 @@ The page expects each app's official web build to be served at `<server>/<app-id
     - the app list from **your own server** (`data.json`), and the update request when the refresh button is pressed. Because the server is on a private network, some browsers (for example Chrome) may ask the visitor once to allow this page to access devices on the local network; if it is denied, the page falls back to the official catalog.
 - Requests to third parties (like any web page, these hosts can see the visitor's IP address):
     - the signed app catalog and app icons from `getartcraft.com`,
-    - screenshots on the app detail pages from `raw.githubusercontent.com` (`storytold/craft-launcher-assets`),
+    - screenshots on the app detail pages from `raw.githubusercontent.com` (`storytold/craft-launcher-assets`), and, only when the catalog key has changed, the current catalog key from `raw.githubusercontent.com` (`storytold/craft-launcher`),
     - fonts are the system's own; nothing else is loaded.
 - Projects and files created in the apps stay in the visitor's browser storage on the visitor's device; nothing is uploaded by this page.
 
