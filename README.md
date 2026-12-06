@@ -49,9 +49,10 @@ The page expects each app's official web build to be served at `<server>/<app-id
 
 - **Design and catalog:** based on [ArtCraft Launcher](https://github.com/storytold/craft-launcher) by the ArtCraft team. The layout, the card hover behavior and the app catalog data (names, taglines, descriptions, feature lists, platforms, colors) come from ArtCraft Launcher and its published catalog, used under the MIT License (ArtCraft Launcher is dual-licensed MIT OR Apache-2.0). See [Third-party notices](#third-party-notices).
 - **The apps** (not included here) are made by their publishers and are open source under their own licenses:
-    - PhotoCraft, VectorCraft, FilmCraft, LightCraft, PdfCraft, EffectCraft, AniCraft, DesignCraft, FigCraft, WordCraft, SoundCraft, DeckCraft, CADCraft, GridCraft, TextureCraft, MaterialCraft and Craft Anything — by the ArtCraft Team and contributors ([github.com/storytold](https://github.com/storytold)), MIT OR Apache-2.0.
+    - PhotoCraft, VectorCraft, FilmCraft, LightCraft, PdfCraft, EffectCraft, AniCraft, DesignCraft, FigCraft, WordCraft, SoundCraft, DeckCraft, CADCraft, GridCraft, TextureCraft, MaterialCraft, StencilCraft, LoopCraft and Craft Anything — by the ArtCraft Team and contributors ([github.com/storytold](https://github.com/storytold)), MIT OR Apache-2.0.
     - SolidCraft — by Tangency Labs and the SolidCraft contributors ([tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)), MIT OR Apache-2.0.
     - MailCraft — by UCS Care Group and the MailCraft contributors ([UCS-Care-Group/mailcraft](https://github.com/UCS-Care-Group/mailcraft)), MIT OR Apache-2.0.
+    - NoteCraft — by AlienTech Software and the NoteCraft contributors ([AlienTechSoftware/notecraft](https://github.com/AlienTechSoftware/notecraft)), MIT OR Apache-2.0.
 - **App icons** are loaded at runtime from `getartcraft.com` and are not redistributed in this repository. They belong to their respective owners.
 - **Screenshots** are loaded at runtime from [storytold/craft-launcher-assets](https://github.com/storytold/craft-launcher-assets) and are not redistributed here. Per its `ATTRIBUTION.md`, the app interfaces shown are under each app's own license and the artwork shown is either in the public domain or was made with the apps.
 - **Social icons** (embedded in `index.html`, as used by ArtCraft Launcher):
